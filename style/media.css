@@ -1,7 +1,7 @@
 @media (width >= 50em) {
 
     body{
-        max-width: 80rem;
+        
         margin: auto;
         overflow: hidden;
     }
@@ -12,8 +12,10 @@
         --h2: 2.5rem;
 
         /* Tamanhos */
-        --px-sm: 2rem;
-        --py-sm: 1.75rem;
+        --size-sm: 1.75rem; 
+        --size-md: 2.5rem;
+        --size-lg: 3.5rem;
+        --size-xl: 4rem;
         --div-txt: 5rem;
     }
 

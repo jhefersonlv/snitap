@@ -1,6 +1,7 @@
 @import url(global.css);
 @import url(media.css);
 @import url(utility.css);
+@import url(keyframes.css);
 
 
 /* Header Styles */
@@ -9,7 +10,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-block: var(--py-sm);
+    padding-block: var(--size-sm);
 
     & img {
        width: 2rem;
@@ -57,6 +58,8 @@ header {
 
 #hero {
     display: grid;
+    padding-top: var(--size-sm);
+    padding-bottom: var(--size-xl);
 
     > div:nth-child(1){
         display: flex;
@@ -132,7 +135,7 @@ header {
         div:nth-child(2) {
             
             flex-direction: var(--direction);
-            gap: var(--px-sm);
+            gap: var(--size-sm);
 
             a:nth-child(2){
                 display: flex;
@@ -148,116 +151,29 @@ header {
     }
 }
 
-/* patins animation */
-
-@keyframes patins {
-    0% {
-        transform: translateX(100rem);
+#scroller {
+    margin-block: 2.5rem;
+    position: relative;
+    
+    .scroller {
+        padding-block: 1rem;
     }
     
-    60% {
-        transform: translateX(-.7rem)
+    .rolling {
+        animation-name: rolling;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
     }
-
-    80% {
-        transform: translateX(.2rem)
-    }
-
-    100% {
-        transform: translateX(0);
-    }
-}
-
-/* Slide Up Animation */
-
-@keyframes slide-up {
-    0%, 22% {
-        transform: translateY(0);
-    }
-
-    /* divertida in */
-    23% {
-        transform: translateY(calc(-100% - 13px));
-    }    
     
-    25% {
-        transform: translateY(calc(-100% + 8px));
-    }    
-    
-    27% {
-        transform: translateY(calc(-100% - 3px));
-    }    
-    
-    29% {
-        transform: translateY(calc(-100% + 1px));
-    }
-
-    /* fim */
-
-    33%, 55% {
-        transform: translatey(-100%);
-    }
-
-    /* saúdavel in */
-    
-    56% {
-        transform: translateY(calc(-200% - 13px));
-    }    
-    
-    58% {
-        transform: translateY(calc(-200% + 8px));
-    }    
-    
-    60% {
-        transform: translateY(calc(-200% - 3px));
-    }    
-    
-    62% {
-        transform: translateY(calc(-200% + 1px));
-    }
-
-    /* fim */
-    
-    66%, 88% {
-        transform: translateY(-200%);
-    }
-
-    /* radical in */
-
-    90% {
-        transform: translateY(calc(-300% - 13px));
-    }    
-    
-    92% {
-        transform: translateY(calc(-300% + 8px));
-    }    
-    
-    94% {
-        transform: translateY(calc(-300% - 3px));
-    }    
-    
-    96% {
-        transform: translateY(calc(-300% + 1px));
-    }
-
-    100% {
-        transform: translateY(-300%);
-    }
-}
-
-/* Rotate Animation */
-
-@keyframes rotate {
-    0% {
-        transform: rotate(-5deg);
-    }
-
-    50% {
-        transform: rotate(5deg);
-    }
-
-    100% {
-        transform: rotate(-5deg);
+    .background-gradient {
+        background: linear-gradient(to right, var(--snitap-sky-mid), var(--snitap-joy-mid));
+        background-size: 400%;
+        animation-name: gradient-effect;
+        animation-duration: 20s;
+        animation-iteration-count: infinite;
+        animation-timing-function: ease;
+        background-position: 0% 50%;
     }
 }
 

@@ -24,8 +24,10 @@
 
     /* Tamanhos */
     --div-txt: 2.5rem;
-    --px-sm: 1.5rem;
-    --py-sm: 0.75rem;
+    --size-sm: 0.75rem; 
+    --size-md: 1.5rem;
+    --size-lg: 2.5rem;
+    --size-xl: 3rem;
 
     --direction: column;
 }

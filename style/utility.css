@@ -1,5 +1,10 @@
 .container {
-    padding-inline: var(--px-sm);
+    padding-inline: var(--size-sm);
+}
+
+.content {
+    max-width: 80rem;
+    margin: auto;
 }
 
 .flex {
@@ -12,6 +17,10 @@
 
 .grid-auto-flow-col{
     grid-auto-flow: column;
+}
+
+.gap-24 {
+    gap: 1.5rem;
 }
 
 .gap-32 {
