@@ -23,8 +23,11 @@
     --h2: 1.5rem;
 
     /* Tamanhos */
+    --div-txt: 2.5rem;
     --px-sm: 1.5rem;
-    --py-sm: 0.75rem
+    --py-sm: 0.75rem;
+
+    --direction: column;
 }
 
 h1, h2 {

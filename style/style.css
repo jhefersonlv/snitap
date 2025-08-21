@@ -115,7 +115,7 @@ header {
             
             overflow: hidden;
             display: inline-block;
-            height: 2.5rem;
+            height: var(--div-txt);
             width: min-content;
             vertical-align: bottom;
             
@@ -130,7 +130,8 @@ header {
         }
 
         div:nth-child(2) {
-
+            
+            flex-direction: var(--direction);
             gap: var(--px-sm);
 
             a:nth-child(2){
@@ -176,71 +177,71 @@ header {
 
     /* divertida in */
     23% {
-        transform: translateY(calc(-2.5rem - 13px));
+        transform: translateY(calc(-100% - 13px));
     }    
     
     25% {
-        transform: translateY(calc(-2.5rem + 8px));
+        transform: translateY(calc(-100% + 8px));
     }    
     
     27% {
-        transform: translateY(calc(-2.5rem - 3px));
+        transform: translateY(calc(-100% - 3px));
     }    
     
     29% {
-        transform: translateY(calc(-2.5rem + 1px));
+        transform: translateY(calc(-100% + 1px));
     }
 
     /* fim */
 
     33%, 55% {
-        transform: translatey(-2.5rem);
+        transform: translatey(-100%);
     }
 
     /* saúdavel in */
     
     56% {
-        transform: translateY(calc(-5rem - 13px));
+        transform: translateY(calc(-200% - 13px));
     }    
     
     58% {
-        transform: translateY(calc(-5rem + 8px));
+        transform: translateY(calc(-200% + 8px));
     }    
     
     60% {
-        transform: translateY(calc(-5rem - 3px));
+        transform: translateY(calc(-200% - 3px));
     }    
     
     62% {
-        transform: translateY(calc(-5rem + 1px));
+        transform: translateY(calc(-200% + 1px));
     }
 
     /* fim */
     
     66%, 88% {
-        transform: translateY(-5rem);
+        transform: translateY(-200%);
     }
 
     /* radical in */
 
     90% {
-        transform: translateY(calc(-7.5rem - 13px));
+        transform: translateY(calc(-300% - 13px));
     }    
     
     92% {
-        transform: translateY(calc(-7.5rem + 8px));
+        transform: translateY(calc(-300% + 8px));
     }    
     
     94% {
-        transform: translateY(calc(-7.5rem - 3px));
+        transform: translateY(calc(-300% - 3px));
     }    
     
     96% {
-        transform: translateY(calc(-7.5rem + 1px));
+        transform: translateY(calc(-300% + 1px));
     }
 
     100% {
-        transform: translateY(-7.5rem);
+        transform: translateY(-300%);
     }
 }
 

@@ -2,6 +2,10 @@
     padding-inline: var(--px-sm);
 }
 
+.flex {
+    display: flex;
+}
+
 .grid {
     display: grid;
 }
@@ -20,7 +24,7 @@
 
 .btn-01{
     display: flex;
-    width: max-content;
+    max-width: max-content;
     gap: .75rem;
     background-color: var(--snitap-sun);
     border-radius: 5rem;
@@ -29,6 +33,11 @@
     font-size: 1rem;
     text-transform: uppercase;
     transition: scale 300ms;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 7px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 7px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
 }
 
 .btn-02 {

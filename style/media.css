@@ -1,5 +1,35 @@
 @media (width >= 50em) {
-    body {
-        background-color: aquamarine;
+
+    body{
+        max-width: 80rem;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    :root{
+        --direction: row;
+        --h1: 4rem;
+        --h2: 2.5rem;
+
+        /* Tamanhos */
+        --px-sm: 2rem;
+        --py-sm: 1.75rem;
+        --div-txt: 5rem;
+    }
+
+    #hero {
+        grid-template-columns: 60% 40%;
+        gap: 0;
+
+        > div:nth-child(2) {
+            order: -1;
+            align-content: center;
+            > div:nth-child(2) {
+                .btn-02 {
+                    order: -1;
+                }
+            }
+        }
+
     }
 }
