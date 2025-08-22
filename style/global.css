@@ -52,7 +52,6 @@ body {
     font-weight: 500;
     color: var(--highlights);
     background-color: var(--bg);
-    width: 100vw;
 }
 
 a {

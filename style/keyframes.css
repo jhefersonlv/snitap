@@ -128,3 +128,15 @@
         background-position: 0% 50%;
     }
 }
+
+@keyframes image-appear {
+    from {
+        opacity: 0%;
+        transform: translateY(100%);
+    }
+
+    to {
+        opacity: 100%;
+        transform: translateY(0);
+    }
+}

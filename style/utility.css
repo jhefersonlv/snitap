@@ -1,5 +1,5 @@
 .container {
-    padding-inline: var(--size-sm);
+    padding-inline: var(--size-md);
 }
 
 .content {

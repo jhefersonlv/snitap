@@ -185,11 +185,14 @@ header {
 
         figure {
             position: relative;
-            width: 312px;
+            width: 100%;
             height: 256px;
             border-radius: 2.5rem;
             margin: auto;
             overflow: hidden;
+            animation: image-appear linear backwards;
+            animation-timeline: view();
+            animation-range: 100px 300px;
             
             img {
                 transition: scale 0.4s ease;
@@ -235,4 +238,82 @@ header {
             }
         }
     }
+}
+
+footer {
+    padding-top: var(--size-xl);
+    padding-bottom: var(--size-sm);
+
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+        
+        > div:nth-child(1){
+            a{
+                display: flex;
+                align-items: center;
+                gap: .75rem;
+                font-weight: 800;
+                font-family: var(--font-syne);
+                
+                img {
+                transition: ease .5s;
+                }
+            }
+            a:hover{
+                img {
+                    transform: rotate(90deg);
+                }
+            }
+        }
+
+        > div:nth-child(2) {
+            ul{
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                a {
+                    position: relative;
+                    &:hover::after{
+                        transform: scaleX(1);
+                        opacity: 1;
+                        
+                    }
+                }
+
+                a::after {
+                    content: "";
+                    width: 100%;
+                    height: 2px;
+                    background-color: var(--snitap-sky-mid);
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    transform: scaleX(0);
+                    opacity: 0;
+                    transition: ease .5s;
+                }
+            }
+
+        }
+
+        > div:nth-child(3) {
+            display: flex;
+            gap: .5rem;
+
+            a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 2.5rem;
+                height: 2.5rem;
+                border-radius: 50%;
+            }
+
+            a:hover{
+                background-color: var(--snitap-sun);
+            }
+        }
 }
