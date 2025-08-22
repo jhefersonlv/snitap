@@ -246,7 +246,7 @@ footer {
 
     display: flex;
     gap: 3rem;
-    flex-direction: column;
+    flex-direction: var(--direction);
         
         > div:nth-child(1){
             a{
@@ -271,7 +271,7 @@ footer {
             ul{
                 list-style: none;
                 display: flex;
-                flex-direction: column;
+                flex-direction: var(--direction);
                 gap: 1.5rem;
 
                 a {
