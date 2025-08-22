@@ -64,3 +64,14 @@
         box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
     }
 }
+
+ .background-gradient {
+        overflow: hidden;
+        background: linear-gradient(to right, var(--snitap-sky-mid), var(--snitap-joy-mid));
+        background-size: 400%;
+        animation-name: gradient-effect;
+        animation-duration: 20s;
+        animation-iteration-count: infinite;
+        animation-timing-function: ease;
+        background-position: 0% 50%;
+    }

@@ -153,27 +153,86 @@ header {
 
 #scroller {
     margin-block: 2.5rem;
-    position: relative;
+    overflow: hidden;
     
     .scroller {
         padding-block: 1rem;
+        overflow: hidden;
     }
     
     .rolling {
+        display: flex;
+        overflow: hidden;
+        
+        img {
         animation-name: rolling;
         animation-duration: 3s;
         animation-iteration-count: infinite;
         animation-timing-function: linear;
+        }
     }
     
-    .background-gradient {
-        background: linear-gradient(to right, var(--snitap-sky-mid), var(--snitap-joy-mid));
-        background-size: 400%;
-        animation-name: gradient-effect;
-        animation-duration: 20s;
-        animation-iteration-count: infinite;
-        animation-timing-function: ease;
-        background-position: 0% 50%;
-    }
+   
 }
 
+#photos {
+    padding-top: var(--size-md);
+    text-align: center;
+
+    > div:nth-child(2){
+        display: grid;
+        gap: 2rem;
+
+        figure {
+            position: relative;
+            width: 312px;
+            height: 256px;
+            border-radius: 2.5rem;
+            margin: auto;
+            overflow: hidden;
+            
+            img {
+                transition: scale 0.4s ease;
+                width: 100%;
+                height: 100%;
+                object-fit: cover ;
+            }
+
+        }
+
+        figure:hover {
+
+            img {
+                scale: 1.1;
+            }
+            
+            figcaption{
+                transform: translateY(-100%);
+            }
+        }
+        
+        figcaption {
+            transition: transform 0.4s ease;
+            padding-right: 2rem;
+            display: flex;
+            gap: .5rem;
+            align-items: center;
+            justify-content: end;
+            position: absolute;
+            width: 100%;
+            height: 5rem;
+            left: 100;
+            background: linear-gradient( #ffffff00, #000000dc);
+
+            img {
+                width: 2rem;
+                height: 2rem;
+            }
+
+            span {
+                color: white;
+                
+            }
+        }
+    }
+}
